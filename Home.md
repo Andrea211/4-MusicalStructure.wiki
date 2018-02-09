@@ -1,1 +1,1 @@
-<a href="https://ibb.co/m4x2xF"><img src="https://preview.ibb.co/buOxWa/4_Musical_Structure.png" alt="4_Musical_Structure" border="0"></a><br /><a target='_blank' href='https://pl.imgbb.com/'>image hosting</a><br />
+ 
